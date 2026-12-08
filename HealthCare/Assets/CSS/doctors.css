@@ -1,0 +1,5 @@
+.doctor-meta { margin-top: auto; padding-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.doctor-meta a { font-size: .86rem; min-height: 44px; padding: 12px 8px; flex: auto; text-align: center; }
+@media (min-width: 961px) and (max-width: 1120px) {
+  .doctor-meta { flex-direction: column; }
+}

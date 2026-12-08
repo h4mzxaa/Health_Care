@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department Overview - HealthCare Plus</title>
+  <link rel="stylesheet" href="Assets/CSS/style.css">
+  <link rel="stylesheet" href="Assets/CSS/departmentDetails.css">
+  <script defer src="Assets/JS/site.js"></script>
+</head>
+
+<body class="detail-page-body">
+
+  <!-- Main Focus Container -->
+  <div class="detail-container">
+
+    <!-- Top Close (Cross) Button -->
+    <a href="departments.html" class="close-btn" title="Close & Go Back">&times;</a>
+
+    <!-- Header Section -->
+    <div class="detail-header">
+      <h1 id="deptTitle">Department Details</h1>
+      <span class="doctors-badge" id="deptDocCount">0 Doctors Available</span>
+    </div>
+
+    <!-- Main Content Layout -->
+    <div class="detail-content-grid">
+
+      <!-- Left Column: Description & Services -->
+      <div class="left-section">
+        <h3>About Department</h3>
+        <p id="deptDescription" class="description-text">Loading information...</p>
+
+        <h3>Core Services & Operations</h3>
+        <ul class="services-list">
+          <li>Advanced diagnostic procedures & consultation</li>
+          <li>24/7 Dedicated patient monitoring</li>
+          <li>Modern medical equipment and specialized care protocols</li>
+        </ul>
+      </div>
+
+      <!-- Right Column: Doctors List & Action -->
+      <div class="right-section">
+        <h3>Specialized Doctors</h3>
+        <ul class="doctors-list" id="deptDoctorsList">
+          <!-- Dynamic Doctor Names -->
+        </ul>
+
+        <a href="booknow.html" class="btn-book-now">Book Appointment Now</a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Dynamic Content Logic -->
+  <script>
+    // Complete Departments Data Object with Images
+    const deptData = {
+      cardiology: {
+        title: "Cardiology Department",
+        image: "Assets/Images/department images/cardiologydepartment.jpg",
+        description: "Our Cardiology department provides comprehensive heart care including advanced diagnostic testing, non-invasive imaging, and customized cardiac treatment pathways tailored for optimal patient recovery.",
+        doctors: ["Dr. Muhammad Ahmed"]
+      },
+      neurology: {
+        title: "Neurology Department",
+        image: "Assets/Images/department images/neurologydeoartment.jpg",
+        description: "Dedicated to treating complex disorders of the nervous system, brain, and spine with modern medical neuro-technology and experienced clinical personnel.",
+        doctors: ["Dr. Omar Farooq"]
+      },
+      pediatrics: {
+        title: "Pediatric Department",
+        image: "Assets/Images/department images/pediatricdepartment.jpg",
+        description: "Providing compassionate, specialized healthcare for newborns, infants, children, and teens with child-friendly environments and certified specialists.",
+        doctors: ["Dr. Abdullah Khan"]
+      },
+      orthopedics: {
+        title: "Orthopedics Department",
+        image: "Assets/Images/department images/orthopedicdepartment.jpg",
+        description: "Expert joint replacements, sports injury treatments, bone trauma management, and post-surgery rehabilitation protocols.",
+        doctors: ["Dr. Ibrahim Siddiqui"]
+      },
+      dental: {
+        title: "Dental Care Unit",
+        image: "Assets/Images/department images/Dental.jpg",
+        description: "Complete preventive, restorative, and aesthetic dental care utilizing advanced sterile technology for all age groups.",
+        doctors: ["Dr. Hamza Qureshi"]
+      },
+      emergency: {
+        title: "Emergency & Trauma Center",
+        image: "Assets/Images/department images/emergencydepartment.jpg",
+        description: "Round-the-clock emergency medical team with state-of-the-art ICU capabilities for urgent trauma response and resuscitation.",
+        doctors: ["Dr. Ayesha Noor"]
+      },
+      dermatology: {
+        title: "Dermatology Department",
+        image: "Assets/Images/department images/dermatologist.jpg",
+        description: "Our Dermatology department provides expert diagnosis and treatment for skin, hair, and nail conditions using advanced clinical procedures and modern dermatological care.",
+        doctors: ["Dr. Fatima Zahra"]
+      },
+
+      psychiatry: {
+        title: "Psychiatry Department",
+        image: "Assets/Images/department images/physichatrist.jpg",
+        description: "Our Psychiatry department specializes in the diagnosis and treatment of mental health conditions through personalized therapy, counseling, and evidence-based psychiatric care.",
+        doctors: ["Dr. Maryam Khalid"]
+      },
+
+    };
+
+    // 1. Extract query parameter from URL (?dept=...)
+    const urlParams = new URLSearchParams(window.location.search);
+    const selectedDept = urlParams.get('dept') || 'cardiology';
+
+    // 2. Select corresponding data (Fallback to cardiology if not found)
+    const currentDept = Object.hasOwn(deptData, selectedDept) ? deptData[selectedDept] : deptData['cardiology'];
+
+    // 3. Dynamic Content Injection into HTML Elements
+    document.getElementById('deptTitle').innerText = currentDept.title;
+    document.getElementById('deptDescription').innerText = currentDept.description;
+    document.getElementById('deptDocCount').innerText = `${currentDept.doctors.length} Doctor${currentDept.doctors.length === 1 ? "" : "s"} Available`;
+
+    // 4. Render Doctors List Dynamically
+    const docListEl = document.getElementById('deptDoctorsList');
+    docListEl.innerHTML = currentDept.doctors.map(doc => `<li>${doc}</li>`).join('');
+
+    // 5. Dynamic Background Image based on Selected Department
+    document.body.style.backgroundImage = `linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.82)), url('${currentDept.image}')`;
+    document.body.style.backgroundSize = 'cover';
+    document.body.style.backgroundPosition = 'center';
+    document.body.style.backgroundAttachment = 'fixed';
+  </script>
+
+</body>
+
+</html>

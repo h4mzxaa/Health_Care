@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - HealthCare Plus</title>
+  <link rel="stylesheet" href="Assets/CSS/style.css">
+  <link rel="stylesheet" href="Assets/CSS/booknow.css">
+  <script defer src="Assets/JS/site.js"></script>
+</head>
+
+<body class="booking-page-body">
+
+  <!-- Main Standalone Container -->
+  <div class="booking-container">
+
+    <!-- Top Close (Cross) Button -->
+    <a href="javascript:void(0);" class="close-btn" onclick="goBack()" title="Close">&times;</a>
+
+    <!-- Header Section -->
+    <div class="booking-header">
+      <h2>Book Your Appointment</h2>
+      <p>Select your preferred doctor and date for an instant medical consultation.</p>
+    </div>
+
+    <!-- Appointment Form -->
+    <form class="appointment-form">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="(123) 456-7890" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="dept">Select Doctor</label>
+          <select id="dept" required>
+            <option value="">Choose a Doctor...</option>
+            <option value="cardiologist">Dr. Muhammad Ahmed (Senior Cardiologist)</option>
+            <option value="pediatrician">Dr. Abdullah Khan (Lead Pediatrician)</option>
+            <option value="neurologist">Dr. Omar Farooq (Chief Neurologist)</option>
+            <option value="dentist">Dr. Hamza Qureshi (Chief Dental Surgeon)</option>
+            <option value="emergency">Dr. Ayesha Noor (Emergency Medicine Director)</option>
+            <option value="dermatologist">Dr. Fatima Zahra (Consultant Dermatologist)</option>
+            <option value="psychiatrist">Dr. Maryam Khalid (Senior Psychiatrist)</option>
+            <option value="orthodontics">Dr. Ibrahim Siddiqui (Lead Orthopedic Specialist)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Select Date</label>
+          <input type="date" id="date" required>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="notes">Additional Notes / Symptoms (Optional)</label>
+        <textarea id="notes" rows="3" placeholder="Briefly describe your concern..."></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-submit">Confirm Booking</button>
+      </div>
+
+    </form>
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const bookingForm = document.querySelector('.appointment-form');
+
+      bookingForm.reset();
+
+      bookingForm.addEventListener('submit', function (e) {
+        e.preventDefault(); // Page reload hone se rokta hai
+
+        alert("Your appointment has been booked successfully!");
+
+        bookingForm.reset();
+      });
+    });
+
+    function goBack() {
+
+      const previousPage = sessionStorage.getItem("previousPage");
+
+      if (previousPage) {
+
+        window.location.replace(previousPage);
+
+      } else {
+
+        window.location.replace("index.html");
+
+      }
+
+    }
+  </script>
+</body>
+
+</html>

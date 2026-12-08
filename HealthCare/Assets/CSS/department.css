@@ -1,0 +1,9 @@
+.features-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.feature-card { position: relative; display: flex; align-items: end; overflow: hidden; border-radius: var(--radius); background: var(--dark-color); min-height: clamp(270px,25vw,380px); }
+.card-bg-img, .card-overlay { position: absolute; inset: 0; }
+.card-overlay { background: linear-gradient(0deg,#041f43fa, #041f437d 45%, transparent 80%); }
+.card-content { position: relative; color: white; padding: 24px; }
+.btn-view-detail { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: .95rem; }
+.feature-card:hover .arrow { transform: translateX(5px); }
+@media (max-width: 1060px) { .features-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 580px) { .features-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,56 @@
+/* Quick contact cards (overlap the banner like the home stats bar) */
+.quick-contact { position: relative; margin-top: -42px; z-index: 2; }
+.quick-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(14px,1.6vw,24px); }
+.quick-card {
+  display: flex; align-items: center; gap: 16px; padding: 22px; background: white;
+  border: 1px solid var(--border-color); border-radius: var(--radius); box-shadow: 0 12px 40px #0a39631a;
+  transition: transform .28s, box-shadow .28s;
+}
+.quick-card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px #0a30551b; }
+.quick-card .feature-icon-box { margin: 0; width: 54px; height: 54px; }
+.quick-card h3 { font-size: 1.05rem; margin-bottom: 2px; }
+.quick-card p { font-size: .9rem; overflow-wrap: anywhere; line-height: 1.4; }
+
+/* Form + info */
+.contact-wrapper { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 30px; align-items: stretch; }
+.contact-form-panel { padding: clamp(22px,3vw,45px); }
+.eyebrow-tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--primary-color); margin-bottom: 10px; }
+.panel-title { font-size: clamp(1.6rem,2.4vw,2rem); margin-bottom: 10px; }
+.panel-intro { margin-bottom: 30px; }
+.form-last { margin-bottom: 25px; }
+.btn-full { width: 100%; }
+.form-note { text-align: center; font-size: .85rem; margin-top: 14px; }
+
+.info-intro { margin-bottom: 14px; }
+.contact-list li { display: flex; gap: 18px; margin-top: 26px; overflow-wrap: anywhere; }
+.contact-list h4 { font-size: 1.125rem; margin-bottom: 5px; }
+.contact-list p { color: var(--primary-light); }
+.info-icon { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 12px; background: #ffffff1c; }
+.contact-list .icon { width: 22px; height: 22px; color: #afe2ff; }
+.hours-alert { color: #ffc107; font-weight: 700; }
+
+/* Map */
+.map-wrap { position: relative; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); background: white; }
+.map-frame { display: block; width: 100%; height: clamp(380px,38vw,540px); border: 0; }
+.map-card {
+  position: absolute; top: 24px; left: 24px; width: min(360px,calc(100% - 48px)); padding: 26px;
+  background: white; border-radius: var(--radius); box-shadow: 0 12px 40px #0a39633a;
+}
+.map-card h3 { margin-bottom: 8px; }
+.map-card p { font-size: .95rem; }
+.map-hours { display: flex; align-items: center; gap: 8px; margin: 14px 0 18px; font-weight: 600; color: var(--secondary-color) !important; }
+.map-hours .icon { width: 1.1em; height: 1.1em; }
+
+@media (max-width: 960px) { .quick-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 900px) {
+  .contact-wrapper { grid-template-columns: minmax(0,1fr); }
+  .map-card { position: static; width: 100%; border-radius: 0; box-shadow: none; border-top: 1px solid var(--border-color); }
+  .map-frame { height: 340px; }
+}
+@media (max-width: 520px) { .quick-grid { grid-template-columns: minmax(0,1fr); } .quick-contact { margin-top: -28px; } }
+
+/* Emergency banner (same look as home page) */
+.emergency-banner { padding: 70px 0; text-align: center; background: #0a407d; color: white; }
+.emergency-content p { color: var(--primary-light); }
+.emergency-phone { display: inline-flex; align-items: center; gap: 14px; font-weight: 700; font-size: clamp(22px,3vw,40px); margin: 18px 0 0; }
+.emergency-phone:hover { color: #b7ebff; }

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Assets/CSS/style.css">
+  <link rel="stylesheet" href="Assets/CSS/doctorsprofile.css">
+  <title>Doctor Profile</title>
+  <script defer src="Assets/JS/site.js"></script>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span><svg class="icon pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>123 Health Ave, Medical District</span>
+      <a href="mailto:contact@healthcareplus.com"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM2 6l10 7L22 6"/></svg>contact@healthcareplus.com</a>
+      <a href="tel:+18005550199"><svg class="icon phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3 4 2Q2 2 2 5a19 19 0 0 0 17 17q3 0 3-2l-1-4-5-2-2 2q-4-2-6-6l2-2Z"/></svg>Emergency: +1 (800) 555-0199</a>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M16 1h8q3 0 3 3v9h9q3 0 3 3v8q0 3-3 3h-9v9q0 3-3 3h-8q-3 0-3-3v-9H4q-3 0-3-3v-8q0-3 3-3h9V4q0-3 3-3Z"/><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" d="M0 21h13l4-9 5 16 4-7h14"/></svg>HealthCare<span>Plus</span></a>
+
+      <!-- Checkbox Hack for CSS-only Mobile Nav -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Navigation menu" aria-controls="navigation">
+      <label for="menu-toggle" class="menu-icon"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></label>
+
+      <ul class="nav-menu" id="navigation">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="doctors.html" class="nav-link active" aria-current="page">Doctors</a></li>
+        <li class="nav-item"><a href="departments.html" class="nav-link">Departments</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="booknow.html" class="btn btn-primary"><svg class="icon calendar" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6M17 2v6M3 11h18M8 15h1m3 0h1m3 0h.2M8 18h1m3 0h1"/></svg>Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!----------------DOCTOR PROFILE------------------>
+
+  <section class="profile-page">
+
+    <!-- Doctor Header -->
+    <div class="doctor-header">
+
+      <!-- Doctor Image -->
+      <div class="doctor-photo">
+        <img src="Assets/Images/doctors images/dribrahimsidique.webp" alt="DR. Ibrahim Siddiqui">
+      </div>
+
+      <!-- Doctor Information -->
+      <div class="doctor-main-info">
+
+        <h1>Dr. Ibrahim Siddiqui</h1>
+        <h3>Lead Orthopedic Specialist</h3>
+        <p class="qualification">MBBS, FCPS Orthopedics, Fellowship Joint Replacement, Sports Medicine Cert.</p>
+
+        <!-- Doctor Statistics -->
+        <div class="info-grid">
+
+          <div>
+            <span>Experience</span>
+            <strong>16+ Years</strong>
+          </div>
+
+          <div>
+            <span>Patients</span>
+            <strong>13900+</strong>
+          </div>
+
+          <div>
+            <span>Rating</span>
+            <strong><span class="rating" role="img" aria-label="Rating"><svg class="icon star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg></span> 4.8</strong>
+          </div>
+
+        </div>
+
+        <!-- Hospital -->
+        <div class="doctor-location"><svg class="icon pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>
+          South City Hospital Clifton, Karachi
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+          <a href="booknow.html" class="appointment-btn"><svg class="icon calendar" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 2v6M17 2v6M3 11h18M8 15h1m3 0h1m3 0h.2M8 18h1m3 0h1"/></svg>Book Appointment</a>
+          <a href="tel:+18005550155" class="call-btn" aria-label="Call hospital support">Call Now</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!------------------------- PROFILE CONTENT---------------------------->
+
+    <div class="profile-content">
+
+      <!-- About Doctor -->
+      <div class="content-card">
+
+        <h2>About Doctor</h2>
+
+        <p>
+          Dr. Ibrahim Siddiqui is a distinguished orthopedic specialist with deep expertise in joint replacement, sports
+          injuries, and spinal disorders. He is known for combining surgical precision with a strong focus on
+          post-operative rehabilitation, helping patients return to active, pain-free lives. His approach blends the
+          latest minimally invasive techniques with thorough, individualized care planning.
+
+          He has successfully performed numerous knee and hip replacement surgeries, and is frequently sought out by
+          athletes and active individuals for sports-related injuries. Dr. Siddiqui is equally dedicated to non-surgical
+          management where appropriate, ensuring every patient receives the least invasive effective treatment for their
+          condition.
+        </p>
+
+      </div>
+
+      <!-- Areas of Expertise -->
+      <div class="content-card">
+
+        <h2>Areas of Expertise</h2>
+
+        <div class="expertise-box">
+          <div><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M7 12l3 3 7-7"/></svg>Joint Replacement </div>
+          <div><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M7 12l3 3 7-7"/></svg>Sports Injuries </div>
+          <div><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M7 12l3 3 7-7"/></svg>Spine Care</div>
+          <div><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M7 12l3 3 7-7"/></svg>Fracture Care</div>
+                </div>
+
+      </div>
+
+      <!-- Doctor Schedule -->
+      <div class="content-card">
+
+        <h2>Availability Schedule</h2>
+
+        <div class="schedule">
+
+          <p>
+            Monday - Friday
+            <span>9:00 AM – 4:00 PM</span>
+          </p>
+
+          <p>
+            Saturday
+            <span>9:00 AM – 1:00 PM</span>
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Patient Reviews -->
+      <div class="content-card">
+
+        <h2>Patient Reviews</h2>
+
+        <div class="review">
+          <h4> Kamran Sheikh <span class="rating" role="img" aria-label="5 stars"><svg class="icon star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg><svg class="icon star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg><svg class="icon star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg><svg class="icon star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg><svg class="icon star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></svg></span></h4>
+
+          <p>
+            Dr. Siddiqui replaced my knee and I was walking comfortably within weeks. His rehabilitation guidance made
+            all the difference in my recovery.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-column">
+        <a href="index.html" class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M16 1h8q3 0 3 3v9h9q3 0 3 3v8q0 3-3 3h-9v9q0 3-3 3h-8q-3 0-3-3v-9H4q-3 0-3-3v-8q0-3 3-3h9V4q0-3 3-3Z"/><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" d="M0 21h13l4-9 5 16 4-7h14"/></svg>HealthCare<span>Plus</span></a>
+        <p>A premier multidisciplinary healthcare ecosystem standardizing medical excellence with personalized, modern
+          medical treatment pathways.</p>
+        <p><svg class="icon pin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> 123 Health Ave, Medical District, USA</p>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Our Doctors</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Our Services</h3>
+        <ul class="footer-links">
+          <li><a href="services.html">Cardiology</a></li>
+          <li><a href="services.html">Dental Care</a></li>
+          <li><a href="services.html">Pediatrics</a></li>
+          <li><a href="services.html">Neurology</a></li>
+          <li><a href="services.html">Orthopedics</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Newsletter</h3>
+        <p>Subscribe to our newsletter to receive updated medical guides and healthy living publications.</p>
+        <form class="newsletter-form" action="#" method="POST">
+          <input type="email" aria-label="Email address" placeholder="Your Email Address" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-flex">
+      <p>&copy; 2026 HealthCare Plus. All Rights Reserved. Designed for Professional Health Environments.</p>
+      <div>
+        <a href="#" style="margin-left: 15px;">Facebook</a>
+        <a href="#" style="margin-left: 15px;">Twitter</a>
+        <a href="#" style="margin-left: 15px;">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

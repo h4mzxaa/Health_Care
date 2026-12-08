@@ -1,0 +1,4 @@
+.about-blocks-grid { margin-top: 60px; }
+.about-block-card { border-top: 3px solid var(--primary-color); }
+.about-block-card.secondary { border-top-color: var(--secondary-color); }
+.feature-card { text-align: center; max-width: 365px; margin-inline: auto; }
